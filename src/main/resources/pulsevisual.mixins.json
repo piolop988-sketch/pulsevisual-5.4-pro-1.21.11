@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "pro.pulsevisual.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MixinHeldItemRenderer",
+    "MixinGameRenderer"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

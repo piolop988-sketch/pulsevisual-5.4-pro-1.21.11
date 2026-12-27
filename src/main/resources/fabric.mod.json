@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pulsevisual",
+  "version": "${version}",
+  "name": "Pulse Visual 5.4 Pro",
+  "description": "Soft Glass ClickGUI, AspectRatio, real custom UI/kill sounds, bundled particle & icon textures, RU/EN language, smooth ChinaHat & TargetESP, Config Profiles, and Corner Mascot.",
+  "authors": ["PulseVisual"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pro.pulsevisual.PulseVisualClient"
+    ]
+  },
+  "mixins": [
+    "pulsevisual.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

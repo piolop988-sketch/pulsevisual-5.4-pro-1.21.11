@@ -1,0 +1,142 @@
+{
+  "armor_alert": {
+    "sounds": [
+      "pulsevisual:armor-alert"
+    ]
+  },
+  "chat_mention": {
+    "sounds": [
+      "pulsevisual:chat-mention"
+    ]
+  },
+  "config_load": {
+    "sounds": [
+      "pulsevisual:config-load"
+    ]
+  },
+  "config_save": {
+    "sounds": [
+      "pulsevisual:config-save"
+    ]
+  },
+  "crystal_kill": {
+    "sounds": [
+      "pulsevisual:crystal-kill"
+    ]
+  },
+  "disable": {
+    "sounds": [
+      "pulsevisual:disable"
+    ]
+  },
+  "enable": {
+    "sounds": [
+      "pulsevisual:enable"
+    ]
+  },
+  "first_launch": {
+    "sounds": [
+      "pulsevisual:first-launch"
+    ]
+  },
+  "found_stash": {
+    "sounds": [
+      "pulsevisual:found-stash"
+    ]
+  },
+  "kill1": {
+    "sounds": [
+      "pulsevisual:kill1"
+    ]
+  },
+  "kill2": {
+    "sounds": [
+      "pulsevisual:kill2"
+    ]
+  },
+  "kill3": {
+    "sounds": [
+      "pulsevisual:kill3"
+    ]
+  },
+  "kill4": {
+    "sounds": [
+      "pulsevisual:kill4"
+    ]
+  },
+  "kill5": {
+    "sounds": [
+      "pulsevisual:kill5"
+    ]
+  },
+  "kill6": {
+    "sounds": [
+      "pulsevisual:kill6"
+    ]
+  },
+  "lag": {
+    "sounds": [
+      "pulsevisual:lag"
+    ]
+  },
+  "lag_back": {
+    "sounds": [
+      "pulsevisual:lag-back"
+    ]
+  },
+  "no_settings": {
+    "sounds": [
+      "pulsevisual:no-settings"
+    ]
+  },
+  "private_message": {
+    "sounds": [
+      "pulsevisual:private-message"
+    ]
+  },
+  "range_in": {
+    "sounds": [
+      "pulsevisual:range-in"
+    ]
+  },
+  "range_out": {
+    "sounds": [
+      "pulsevisual:range-out"
+    ]
+  },
+  "settings_close": {
+    "sounds": [
+      "pulsevisual:settings-close"
+    ]
+  },
+  "settings_open": {
+    "sounds": [
+      "pulsevisual:settings-open"
+    ]
+  },
+  "shutdown": {
+    "sounds": [
+      "pulsevisual:shutdown"
+    ]
+  },
+  "startup": {
+    "sounds": [
+      "pulsevisual:startup"
+    ]
+  },
+  "switch_left": {
+    "sounds": [
+      "pulsevisual:switch-left"
+    ]
+  },
+  "switch_right": {
+    "sounds": [
+      "pulsevisual:switch-right"
+    ]
+  },
+  "totem_pop": {
+    "sounds": [
+      "pulsevisual:totem-pop"
+    ]
+  }
+}
