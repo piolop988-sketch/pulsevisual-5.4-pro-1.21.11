@@ -66,7 +66,7 @@ public class HudEditorScreen extends Screen {
         int tbW = 240, tbX = (this.width - tbW) / 2, tbY = 12;
         if (btn == 0 && mx >= tbX + 8 && mx <= tbX + 114 && my >= tbY + 26 && my <= tbY + 46) {
             PulseConfig.INSTANCE.resetHudPositions();
-            PulseSounds.playUi(PulseSounds.TOGGLE_OFF, 0.55f);
+            PulseSounds.playUi(PulseSounds.DISABLE, 0.55f);
             dragging = -1;
             return true;
         }
@@ -80,7 +80,7 @@ public class HudEditorScreen extends Screen {
         // Release active dragged widget
         if (dragging != -1) {
             PulseConfig.save();
-            PulseSounds.playUi(PulseSounds.TOGGLE_ON, 0.45f);
+            PulseSounds.playUi(PulseSounds.ENABLE, 0.45f);
             dragging = -1;
             return true;
         }
@@ -93,7 +93,7 @@ public class HudEditorScreen extends Screen {
                     dragging = i;
                     dragOffX = (int) mx - b[0];
                     dragOffY = (int) my - b[1];
-                    PulseSounds.playUi(PulseSounds.STEP, 0.45f);
+                    PulseSounds.playUi(PulseSounds.SWITCH_RIGHT, 0.45f);
                     return true;
                 }
             }
